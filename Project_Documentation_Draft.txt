@@ -1,0 +1,95 @@
+NUMBER QUEST
+FOCP-I MINI PROJECT – PROJECT DOCUMENTATION DRAFT
+
+1. Project Title
+Number Quest – Console-Based Number Guessing Game in C
+
+2. Objective
+The objective of this project is to develop a console-based game in C in which the computer generates a secret random number and the player attempts to guess it within a limited number of attempts. The program provides hints indicating whether the guess is too high or too low.
+
+3. Problem Statement
+The project provides a simple interactive number guessing game. It uses fundamental C programming concepts such as variables, input/output, conditional statements, loops, functions, switch statements, and random number generation.
+
+4. Tools and Technologies
+- Programming language: C
+- Compiler: GCC
+- Editor: Visual Studio Code (or another C editor)
+- Version control and submission: GitHub
+
+5. Game Rules and Features
+- The player can start a game, view instructions, or exit.
+- The player chooses Easy, Medium, or Hard.
+- Easy: number range 1–50, 10 attempts.
+- Medium: number range 1–100, 7 attempts.
+- Hard: number range 1–200, 5 attempts.
+- The computer generates a random number.
+- After each valid guess, the program displays a higher or lower hint.
+- The game displays a winning message and score if the player guesses correctly.
+- If attempts run out, the game displays the secret number and a losing message.
+
+6. Algorithm
+1. Start the program and seed the random number generator.
+2. Display the main menu.
+3. Read the user's menu choice.
+4. If Start Game is selected, display difficulty options.
+5. Set the number range and maximum attempts according to difficulty.
+6. Generate a random number in the selected range.
+7. Ask the player to enter a guess.
+8. Validate that the guess is numeric and within the selected range.
+9. Compare the guess with the secret number.
+10. If equal, display the winning message and calculate the score.
+11. If lower, display a hint to guess higher.
+12. If higher, display a hint to guess lower.
+13. Repeat until the player wins or uses all attempts.
+14. Display the result and return to the menu or exit.
+
+7. C Concepts Used
+- Variables and data types: store guesses, secret number, attempts, and score.
+- printf(): displays text and results.
+- scanf(): reads user input.
+- if-else: compares the guess with the secret number.
+- while loop: repeats the game while attempts remain.
+- switch: handles menu and difficulty choices.
+- Functions: divide the program into manageable tasks.
+- Pointers: allow selectDifficulty() to update the range and attempt variables.
+- rand() and srand(): generate pseudo-random numbers.
+- time(): provides a changing seed for the random number generator.
+
+8. Functions
+- displayMenu(): prints the main menu.
+- displayInstructions(): prints the rules.
+- selectDifficulty(): sets the range and attempts.
+- generateRandomNumber(): returns a random number in the selected range.
+- calculateScore(): calculates the score based on attempts used.
+- playGame(): controls one round of the game.
+
+9. Testing
+Complete this table after running the program. Record actual results, not assumed results.
+
+| Test | Expected behaviour | Actual result |
+|---|---|---|
+| Select Easy | Range 1–50 and 10 attempts | __________ |
+| Select Medium | Range 1–100 and 7 attempts | __________ |
+| Select Hard | Range 1–200 and 5 attempts | __________ |
+| Guess too low | Higher hint appears | __________ |
+| Guess too high | Lower hint appears | __________ |
+| Guess correctly | Winning message and score appear | __________ |
+| Use all attempts | Losing message and secret number appear | __________ |
+| Enter invalid text | Input error is handled | __________ |
+
+10. Team Contributions
+Member 1: ______________________________________________
+Member 2: ______________________________________________
+Member 3: ______________________________________________
+
+Describe actual contributions honestly. All members should review and understand the entire program.
+
+11. Conclusion
+Number Quest demonstrates how basic C programming concepts can be combined to create an interactive console-based game. The project provides practice with input/output, conditions, loops, functions, switch statements, pointers, and random number generation.
+
+12. GitHub Repository
+Repository name: Project_Number_Quest
+Repository URL: __________________________________________
+
+IMPORTANT:
+This is a documentation draft, not a substitute for a faculty-provided template. Add team details, actual test results, screenshots, and any sections required by your teacher before submission.
